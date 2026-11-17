@@ -38,7 +38,7 @@ function Projects() {
                 </p>
 
                 <p className="tech">
-                  Python · FastAPI · PostgreSQL · Streamlit
+                  Python · FastAPI · PostgreSQL · React · TypeScript
                 </p>
 
                 <div className="project-links">
@@ -47,7 +47,7 @@ function Projects() {
                   </Link>
 
                   <a
-                    href="https://sortview.streamlit.app/?guest=1"
+                    href="https://app.sortviewapp.com/"
                     target="_blank"
                     rel="noreferrer"
                   >
