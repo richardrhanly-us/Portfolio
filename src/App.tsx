@@ -17,6 +17,7 @@ import RotationLab from "./pages/projects/RotationLab";
 import WaterUtilityGIS from "./pages/projects/WaterUtilityGIS";
 import CloudReliabilityLab from "./pages/projects/CloudReliabilityLab";
 import VehicleTelemetry from "./pages/projects/VehicleTelemetry";
+import ShiftView from "./pages/projects/ShiftView";
 
 function App() {
   return (
@@ -34,6 +35,7 @@ function App() {
         <Route path="/projects/nba-prediction" element={<NBAPrediction />} />
         <Route path="/projects/poker-tracker" element={<PokerTracker />} />
         <Route path="/projects/rotationlab" element={<RotationLab />} />
+        <Route path="/projects/shiftview" element={<ShiftView />} />
 
         <Route
           path="/projects/aircraft-simulator"

@@ -67,6 +67,37 @@ function Projects() {
 
             <article className="project-card">
               <img
+                src="/images/shiftview.png"
+                alt="ShiftView staff time report with desk share breakdown"
+                className="project-image"
+              />
+
+              <div className="project-content">
+                <h3>ShiftView</h3>
+
+                <p>
+                  A staff scheduling application for a multi-branch public
+                  library, with draft-and-publish schedules, role-based access,
+                  and desk coverage reporting. In production use.
+                </p>
+
+                <p className="tech">
+                  React · TypeScript · FastAPI · PostgreSQL · Docker
+                </p>
+
+                <div className="project-links">
+                  <Link
+                    to="/projects/shiftview"
+                    className="project-detail-link"
+                  >
+                    View Project →
+                  </Link>
+                </div>
+              </div>
+            </article>
+
+            <article className="project-card">
+              <img
                 src="/images/rotationlab.png"
                 alt="RotationLab NBA lineup and rotation analysis application"
                 className="project-image"
